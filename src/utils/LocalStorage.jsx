@@ -86,6 +86,9 @@ localStorage.setItem('employees',JSON.stringify(employees))
 localStorage.setItem('admin',JSON.stringify(admin))
 }
 export function getlocalstorage(){
+  if(!localStorage.getItem('admin') || !localStorage.getItem('employees')){
+    setlocalstorage()
+  }
    let employees= JSON.parse(localStorage.getItem('employees'))
    let admin =JSON.parse(localStorage.getItem('admin'))
  
