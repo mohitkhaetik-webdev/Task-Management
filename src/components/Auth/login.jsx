@@ -15,7 +15,7 @@ function Login({ handlelogin }) {
     return (
         <>
             <div className='flex min-h-screen min-w-screen items-center justify-center '>
-                <div className=' border-0 rounded-lg border-4 p-0 sm:p-10 md:p-20 border-amber-600 mx-4'>
+                <div className='  rounded-lg sm:border-2 p-0 sm:p-10 md:p-20 border-amber-600 mx-4'>
                     <form className='flex flex-col space-y-3 ' onSubmit={(e) => sumbithandler(e)}>
                         <input required
                             value={email}
