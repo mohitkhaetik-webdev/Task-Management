@@ -5,9 +5,9 @@ function Newtask({ taskdata, onupdate, updatetaskcount }) {
 
 
   function changetoaccept() {
-    if(!taskdata.active){
+    
       updatetaskcount('active')
-    }
+    
    
     onupdate({ ...taskdata, active: true, newTask: false,})
     console.log(taskdata);

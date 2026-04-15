@@ -42,7 +42,6 @@ function App() {
         localStorage.setItem('loggedInUser', JSON.stringify({ role: 'employee', data: employee }))
         setLoggedIn(employee)
         console.log(employee)
-
         return
       }
 
